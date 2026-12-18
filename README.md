@@ -4,6 +4,7 @@ Open source tools and scripts by Arctic Wolf:
 
 ## Pack Alerts
 
+- [202612-colombia-judicial-phishing-campaign-delivers-violetrat](pack_alerts/202612-colombia-judicial-phishing-campaign-delivers-violetrat/README.md)
 - [202612-threat-actors-abuse-vendor-service-principals-and-aws-keys](pack_alerts/202612-threat-actors-abuse-vendor-service-principals-and-aws-keys/README.md)
 - [202612-antifox-tencent-entra-id-m365-sharepoint](pack_alerts/202612-antifox-tencent-entra-id-m365-sharepoint/README.md)
 - [202611-aitm-enabled-bec-targets-us-credit-unions-community-banks](pack_alerts/202611-aitm-enabled-bec-targets-us-credit-unions-community-banks/README.md)
