@@ -8,7 +8,7 @@
 ## KEY FINDINGS
 - Arctic Wolf has identified a phishing campaign targeting Colombian organizations, fabricating a legal situation as the lure to deliver VioletRAT and two vulnerable drivers.
 
-- **Embedded binaries:** The DLL file decrypts five resources using a variation of Chacha20 with the same key but a different nonce, loads the resources in memory, and injects the RAT into the legitimate process `RegAsm.exe`.
+- **Embedded binaries:** The DLL file decrypts five resources using a variation of ChaCha20 with the same key but a different nonce, loads the resources in memory, and injects the RAT into the legitimate process `RegAsm.exe`.
 
 - **BYOVD capability:** The main EXE is a .NET binary, while the two other binaries are kernel drivers. Analysis identified them as vulnerable and enable a plausible path to impair endpoint defenses.
 
